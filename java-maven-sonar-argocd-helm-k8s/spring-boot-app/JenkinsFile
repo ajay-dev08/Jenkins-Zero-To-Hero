@@ -40,7 +40,7 @@ pipeline {
 
     stage('Build and Push Docker Image') {
       environment {
-        DOCKER_IMAGE = "abhishekf5/ultimate-cicd:${BUILD_NUMBER}"
+        DOCKER_IMAGE = "ajaykumardocker01/ultimate-cicd:${BUILD_NUMBER}"
       }
       steps {
         script {
